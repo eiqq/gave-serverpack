@@ -21,9 +21,9 @@ fi
 
 [ -f server.properties ] || cp server.properties.default server.properties
 
-# 리소스팩: github eiqq/danta-resourcepack 의 gave 브랜치. 서버가 이 파일을 읽고, 접속자에게는 이 주소를 보낸다
-PACK_URL="https://raw.githubusercontent.com/eiqq/danta-resourcepack/f89a448e3b380be8e5b6dc099d26c7b172afd56b/gave_pack.zip"
-PACK_SHA1="fff5f1b120132fbcd34e69a8cb50fc25478e4009"
+# 리소스팩: 이 저장소의 릴리스에 올린 것. 서버가 이 파일을 읽고, 접속자에게는 이 주소를 보낸다(PACK_URL 을 미리 정해 두면 그것을 쓴다)
+PACK_URL="${PACK_URL:-https://github.com/eiqq/gave-serverpack/releases/download/pack-fff5f1b12013/Gave-pack.zip}"
+PACK_SHA1="${PACK_SHA1:-fff5f1b120132fbcd34e69a8cb50fc25478e4009}"
 mkdir -p pack
 HAVE=""
 if [ -f pack/Gave-pack.zip ]; then

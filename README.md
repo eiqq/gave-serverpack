@@ -17,7 +17,7 @@
 
 ## 리소스팩
 
-접속하는 사람은 리소스팩을 https://github.com/eiqq/danta-resourcepack 의 `gave` 브랜치(`gave_pack.zip`, 모습과 소리를 합친 팩 하나)에서 저절로 받는다. 서버는 `pack/Gave-pack.zip` 을 읽어 같은 파일인지 맞춰 보고, 다르거나 못 받으면 이 PC 의 8088 포트로 보낸다. 팩을 바꾸면 `run.bat` 과 `run.sh` 의 `PACK_URL`, `PACK_SHA1` 두 줄을 고친다.
+접속하는 사람은 리소스팩을 이 저장소의 [릴리스](https://github.com/eiqq/gave-serverpack/releases)(`Gave-pack.zip`, 모습과 소리를 합친 팩 하나)에서 저절로 받는다. 서버는 `pack/Gave-pack.zip` 을 읽어 같은 파일인지 맞춰 보고, 다르거나 못 받으면 이 PC 의 8088 포트로 보낸다. 팩을 바꾸면 `run.bat` 과 `run.sh` 의 `PACK_URL`, `PACK_SHA1` 두 줄을 고친다.
 
 ## 운영자와 명령
 
